@@ -74,3 +74,17 @@ ARCH=
 * gcc-library
 * libc-full
 * gcc-full
+
+
+
+准备资源
+-------
+
+isl: 0.24
+gmp: 6.3.0
+mpc: 1.3.1
+gcc: 16.2.0
+mpfr: 4.2.2
+glibc: 2.44
+linux: 6.12.112
+binutils: 2.47

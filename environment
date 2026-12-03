@@ -1,0 +1,4 @@
+export
+export SYSROOT=
+export PATH="$root/usr/bin:$PATH"
+export CC=gcc
